@@ -1,0 +1,38 @@
+.superior{
+    background-image: url(BACKGR.png) !important;
+    background-size: cover;
+    background-position: center;
+
+    background-image: linear-gradient(red, blue, to left);
+
+}
+
+.menu {
+    background-color: rgb(6, 26, 70);
+    color: white;
+    height: 100vh;
+}
+
+.menu li{
+    list-style: none;
+}
+
+.menu li a{
+    color: white;
+    text-decoration: none;
+}
+
+.menu li a:hover{
+    color: white;
+    text-decoration: none;
+}
+
+.menu li a:hover{
+    color: cornflowerblue;
+}
+
+@media(max-width: 768px){
+    .menu{
+        display: none;
+    }
+}

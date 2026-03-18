@@ -1,0 +1,30 @@
+body{
+      background-image: url(BACKGR.png) !important;
+    background-color: rgb(11, 11, 105) !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+.painel{
+   background-color: rgba(226, 229, 231, 0.349);
+    width: 300px;
+    height: 300px;
+    box-shadow: 2px 2px 10px;
+    border-radius: 10px;
+    padding: 8px;
+    color: rgb(0, 47, 125);
+  border-top-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+  align-content: center;
+}
+
+.cabecalho{
+    font-size: 30px;
+    text-align: center;
+}
+input{
+    background-color: white;
+}
